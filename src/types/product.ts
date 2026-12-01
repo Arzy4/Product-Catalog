@@ -28,3 +28,15 @@ export interface ProductData {
   brands: Brand[];
   products: Product[];
 }
+
+export interface ProductFilters {
+  category: string;
+  subcategory: string;
+  brand: string;
+}
+
+export interface ProductLoaderData extends ProductData {
+  filters: ProductFilters;
+  availableSubCategories: SubCategory[];
+  availableBrands: Brand[];
+}
