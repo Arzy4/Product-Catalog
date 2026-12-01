@@ -1,75 +1,112 @@
-# React + TypeScript + Vite
+# Catalog. — Product Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+Catalog. is a responsive product catalog web application
+designed to simplify product discovery through a hierarchical
+filtering system. Users can browse and filter products based
+on categories, sub-categories, and brands through an intuitive
+and user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Developed using React, TypeScript, and Tailwind CSS, the
+application leverages React Router's Data API to manage data
+loading and URL-based filtering. The selected filters are
+synchronized with URL search parameters, ensuring that the
+application maintains its filtering state after page refreshes
+and supports shareable filtered URLs.
 
-## React Compiler
+The project emphasizes responsive design, accessibility,
+reusable components, maintainable code, and efficient state
+management without relying on external state management
+libraries.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features
 
-## Expanding the ESLint configuration
+- Cascading category, sub-category, and brand filters.
+- Dynamic product filtering based on selected criteria.
+- URL search parameter synchronization.
+- Persistent filter selections after page refresh.
+- Dynamic breadcrumb navigation.
+- Reset Filter functionality.
+- Reusable product card components.
+- Responsive layout across different screen sizes.
+- Accessible and semantic HTML elements.
+- Local JSON-based product dataset.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Technology Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Technology       | Purpose                                        |
+| ---------------- | ---------------------------------------------- |
+| React            | Frontend development                           |
+| TypeScript       | Static typing and type safety                  |
+| Vite             | Development environment and build tool         |
+| Tailwind CSS     | Styling and responsive design                  |
+| React Router DOM | Routing, data loading, and URL synchronization |
+| Lucide React     | Icons and visual elements                      |
+| JSON             | Local product data source                      |
+| Git & GitHub     | Version control and repository management      |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Getting Started
 
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository.
+
+   ```bash
+   git clone <https://github.com/Arzy4/Product-Catalog.git>
+   ```
+
+2. Navigate to the project directory.
+
+   ```bash
+   cd product-catalog-challenge
+   ```
+
+3. Install the dependencies.
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server.
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in the terminal.
+
+## Production Build
+
+To generate a production-ready build, run:
+
+```bash
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+To preview the production build locally, run:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run preview
 ```
+
+## Project Screenshots
+
+### Default Product Catalog
+
+![Default Product Catalog](./src/assets/product-catalog.png)
+
+### Filtered Product Catalog
+
+![Filtered Product Catalog](./src/assets/filtered-products.png)
+
+### Mobile View
+
+![Mobile View](./src/assets/mobile-view.png)
